@@ -17,7 +17,7 @@
 
 | AI Assistant | Pipeline | Data Analysis | Machine Learning (ML) | Others |
 |:-------------|:---------|:--------------|:----------------------|:-------|
-| Jarvis | [InstaScope](https://github.com/mohanraj-official/InstaScope) | [Dashboards](https://github.com/mohanraj-official/DASHBOARDS) | [Credit Card Fraud Detection](https://github.com/mohanraj-official/Machine_Learning-Credit-Card-Fraud-Detection) | [KS-MILK](https://github.com/mohanraj-official/KS-MILK) |
+|  [Jarvis](https://github.com/mohanraj-official/jarvis) | [InstaScope](https://github.com/mohanraj-official/InstaScope) | [Dashboards](https://github.com/mohanraj-official/DASHBOARDS) | [Credit Card Fraud Detection](https://github.com/mohanraj-official/Machine_Learning-Credit-Card-Fraud-Detection) | [KS-MILK](https://github.com/mohanraj-official/KS-MILK) |
 | | | [Qspiders Batch Tracking](https://github.com/mohanraj-official/QSpiders-Training-Batch-Performance) |  [Heart Attack Prediction](https://github.com/mohanraj-official/heart_predict)  | [LeetCode Questions](https://github.com/mohanraj-official/LEETCODE-QUESTIONS)  |
 | | | [Power BI - Hyderabad Metro Operations](https://github.com/mohanraj-official/HYDERABAD-METRO-OPERATIONS) || [Entri Assignments](https://github.com/mohanraj-official/Entri-Assignments) |
 | | | [Python - Marketing Campaign Performance Analysis](https://github.com/mohanraj-official/Python---Marketing-Campaign-Performance-Insights) | | |
